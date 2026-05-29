@@ -1,0 +1,8 @@
+node_modules/
+.next/
+data/
+data/sessions/
+*.db
+.env
+.env.local
+.DS_Store
